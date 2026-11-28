@@ -14,7 +14,7 @@ Details of the method and experimental results can be found in our paper.
 
 3. Results are written to `results/`: one JSON file per analysis and platform, the main tables in `results/summary.md`, and the figures in `results/figures/`.
 
-To run a single analysis, use `python -m agentquote.experiments <task> --data data --out results`, where `<task>` is one of `prepare`, `breakdown`, `quotes`, `choice`, `ablation`, `shift`, `efficiency`, `sensitivity`, `case` and `figures`. Settings such as α, δ and the number of rollouts are in `agentquote/config.py`.
+To run a single analysis, use `python -m agentquote.experiments <task> --data data --out results`, where `<task>` is one of `prepare`, `breakdown`, `quotes`, `choice`, `ablation`, `shift`, `efficiency`, `sensitivity`, `case` and `figures`.
 
 ## Collecting live sessions
 
