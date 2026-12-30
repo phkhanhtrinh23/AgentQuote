@@ -1,13 +1,13 @@
-"""Earth Engine testbed: regions, drafted plans and fully metered agent sessions.
+"""Earth Engine testbed: regions, drafted plans and agent sessions.
 
 Request types follow the geospatial benchmarks and templated analyses: CBGB and UnivEARTH questions (their
 data is named, so only the backbone varies), building area and count (Open Buildings, a Sentinel-2
 classifier, Dynamic World), built-up fraction and tree cover (Sentinel-2, Landsat, MODIS, index threshold or
 random forest), flood extent on Sen1Floods11-sized chips (Sentinel-1, Sentinel-2, MODIS) and NDVI change
-(no reference). Every candidate configuration of every request is executed once under the agent protocol:
+(no reference). Every candidate configuration of every request is run once under the agent protocol:
 a shared draft, exploration, and up to N_max attempts that react to the previous attempt's feedback.
 
-Costs are metered per operator class (EECU-s), per turn (list-price tokens) and per call (latency). Sessions
+Costs are computed per operator class (EECU-s), per turn (list-price tokens) and per call (latency). Sessions
 are written in the same log format as live collection, so every downstream step reads them unchanged.
 """
 from __future__ import annotations

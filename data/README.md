@@ -12,9 +12,11 @@ data/
     └── sessions.jsonl
 ```
 
-There are two ways to fill it.
+`run_all.sh` reads logged sessions from this folder and does not generate any. Fill it with live sessions (below). Testbed sessions can also be written for testing.
 
 ## Testbed sessions
+
+`run_all.sh` does not create these sessions.
 
 ```sh
 python scripts/generate_testbed.py --out data

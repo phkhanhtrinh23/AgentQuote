@@ -1,4 +1,4 @@
-"""BigQuery testbed: text-to-SQL agent sessions over public databases with metered bytes, tokens and time.
+"""BigQuery testbed: text-to-SQL agent sessions over public databases with bytes, tokens and time.
 
 The layout follows the BigQuery part of Spider 2.0-Lite: 205 questions over 70 databases, each question naming
 its database, so the candidates differ by backbone only. Table sizes follow the tables that gold queries read.

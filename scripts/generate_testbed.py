@@ -1,4 +1,4 @@
-"""Generate metered agent sessions on the testbed platforms.
+"""Generate agent sessions on the testbed platforms.
 
   python scripts/generate_testbed.py --out data                 # Earth Engine and BigQuery pools
   python scripts/generate_testbed.py --out data --scale 0.2     # a smaller pool
